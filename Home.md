@@ -2,6 +2,8 @@ Welcome to the sui-java-sdk wiki!
 
 Project roadmap is [here](https://github.com/ograysoft/sui-java-sdk/wiki/Roadmap)
 
+Generated Javadoc is [here](https://ograysoft.github.io/sui-java-sdk/annotated.html)
+
 ## How does it work
 
 SUI Java SDK perform JSON RPC call to 'rpc.discover' to get list of available RPC methods from live SUI node.
