@@ -35,6 +35,7 @@ Here is example of auto-generated sources:
    }
 ```
 
+Complete generated Javadoc is [here](https://ograysoft.github.io/sui-java-sdk/classorg_1_1sui_1_1_s_u_i.html)
 
 Then it compiles on fly generated sources making SUI gateway available immediately for usage.
 
