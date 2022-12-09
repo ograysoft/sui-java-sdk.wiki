@@ -17,8 +17,11 @@ Release v1.0.0
 ## How does it work
 
 SUI Java SDK perform JSON RPC call to 'rpc.discover' to get list of available RPC methods from live SUI node.
-[class SuiGate](https://github.com/ograysoft/sui-java-sdk/blob/main/src/main/java/org/ogray/sui/SuiGate.java) used for communcation with SUI using RPC calls.
+class [SuiGate](https://github.com/ograysoft/sui-java-sdk/blob/main/src/main/java/org/ogray/sui/SuiGate.java) used for communcation with SUI using RPC calls.
 
+After receiving response list of available methods provided to [SuiClassGenerator](https://github.com/ograysoft/sui-java-sdk/blob/main/src/main/java/org/ogray/sui/compiler/SuiClassGenerator.java) which generates sources of class [SUI](https://github.com/ograysoft/sui-java-sdk/blob/main/src/main/java/org/sui/SUI.java) overwriting its contents.
+
+Then it compiles on fly generated sources making SUI gateway available immidiately for usage.
 
 
 
