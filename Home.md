@@ -23,11 +23,9 @@ After receiving response list of available methods provided to [SuiClassGenerato
 
 Then it compiles on fly generated sources making SUI gateway available immediately for usage.
 
-`  
+`
 SUI sui = new SUI();  
-
 SuiJsonResponse resp = sui.sui_getObjectsOwnedByAddress(args[1]);  
-
 System.out.println(resp);  
 `
 
