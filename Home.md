@@ -21,7 +21,10 @@ class [SuiGate](https://github.com/ograysoft/sui-java-sdk/blob/main/src/main/jav
 
 After receiving response list of available methods provided to [SuiClassGenerator](https://github.com/ograysoft/sui-java-sdk/blob/main/src/main/java/org/ogray/sui/compiler/SuiClassGenerator.java) which generates sources of class [SUI](https://github.com/ograysoft/sui-java-sdk/blob/main/src/main/java/org/sui/SUI.java) overwriting its contents.
 
-Then it compiles on fly generated sources making SUI gateway available immidiately for usage.
+Then it compiles on fly generated sources making SUI gateway available immediately for usage.
 
+`SUI sui = new SUI();
+ SuiJsonResponse resp = sui.sui_getObjectsOwnedByAddress(args[1]);
+ System.out.println(resp);`
 
 
